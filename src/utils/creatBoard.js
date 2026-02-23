@@ -1,7 +1,6 @@
 
-export function creatBoard(rows, cols) {
+export function creatBoard(rows, cols, randomIndex) {
     const board = []
-    const randomIndex = Math.floor(Math.random() * (rows * cols));
     for (let i = 0; i < rows * cols; i++) {
         if (i === randomIndex) {
             board.push({ className: "selected" })
@@ -9,4 +8,5 @@ export function creatBoard(rows, cols) {
             board.push({ className: "none" })
         }
     }
+    return board
 }
