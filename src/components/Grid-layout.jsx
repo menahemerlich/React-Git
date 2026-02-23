@@ -29,6 +29,7 @@ function GridLayout() {
     }
     return (
         <>
+        <h1>welcome to the game!</h1>
             {feedback && (<div className='feedback'><h1>{feedback} </h1> <div className='activ'></div></div>)}
             <div className='grid'>
                 {board.map((item, index) => {
