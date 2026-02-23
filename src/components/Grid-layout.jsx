@@ -1,6 +1,7 @@
 import React from 'react'
 
 function GridLayout() {
+    
     const rows = 10
     const cols = 10
   return (
