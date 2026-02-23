@@ -23,12 +23,13 @@ function GridLayout() {
         if (e.target.className === "selected") {
             e.target.className = "activ"
             setFidbek("find the Secret Color! ")
+        } else {
+            e.target.className = "wrong"
         }
     }
     return (
         <>
             {feedback && (<div className='feedback'><h1>{feedback} </h1> <div className='activ'></div></div>)}
-
             <div className='grid'>
                 {board.map((item, index) => {
                     return (
