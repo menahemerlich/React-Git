@@ -38,7 +38,7 @@ function GridLayout() {
                     )
                 })}
             </div>
-            <h1>Clicks Num.: {count}</h1>
+            <h1>Clicks Counter: {count}</h1>
         </>
     )
 }
